@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="CodeFiner">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#g1)"/>
+  <g fill="#ffffff">
+    <path d="M196 188l-74 68 74 68 23-25-46-43 46-43z"/>
+    <path d="M316 188l74 68-74 68-23-25 46-43-46-43z"/>
+    <rect x="232" y="172" width="20" height="168" rx="10" transform="rotate(12 242 256)"/>
+  </g>
+  <text x="256" y="430" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="700" fill="#ffffff">CodeFiner</text>
+</svg>
+
